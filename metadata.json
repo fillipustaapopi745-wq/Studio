@@ -1,0 +1,6 @@
+{
+  "name": "AuraCam",
+  "description": "Professional camera application featuring CameraX, real-time GPU effects pipeline, ML Kit face mesh tracking, beauty retouch, pro manual controls, and media recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
